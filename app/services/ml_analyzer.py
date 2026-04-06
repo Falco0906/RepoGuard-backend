@@ -15,6 +15,7 @@ def load_classifier() -> None:
         return
 
     try:
+        print("ML model loading...")
         _classifier = pipeline(
             "text-classification",
             model="distilbert-base-uncased",
